@@ -1,0 +1,18 @@
+# Core LlamaIndex packages
+llama-index
+llama-index-core
+llama-index-embeddings-openai
+llama-index-llms-openai
+
+# OpenAI API
+openai
+
+# Data Processing
+python-dotenv
+
+# Optional: Langfuse observability (OpenTelemetry integration)
+langfuse
+openinference-instrumentation-llama-index
+
+# Additional utilities
+pydantic
